@@ -390,7 +390,7 @@ For issues or questions:
 - Review code comments for implementation details
 - Consult PHP and MySQL documentation
 - uiindustryprivetlimited@gmail.com
-- +94764353012(Oener of the UIDD)
+- +94764353012(Owner of the UIDD)
 
 ## 🔄 Version History
 
