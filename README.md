@@ -21,6 +21,13 @@ A comprehensive web-based network port analyzer for cybersecurity professionals 
 - ✅ **Rate Limiting**: Prevents abuse and overuse
 - ✅ **Responsive UI**: Modern, mobile-friendly interface
 
+  
+### IMAGES
+<img width="1919" height="959" alt="Screenshot 2025-12-17 004948" src="https://github.com/user-attachments/assets/139e9605-4cf5-4968-840c-3c3f742742d9" />
+<img width="1918" height="939" alt="Screenshot 2025-12-17 013819" src="https://github.com/user-attachments/assets/5bcd0f5d-681a-4feb-ac6c-88821749ecd5" />
+<img width="1904" height="960" alt="Screenshot 2025-12-17 013831" src="https://github.com/user-attachments/assets/62b8bee8-1fa9-4814-8008-b78a5971d5f0" />
+<img width="1917" height="956" alt="Screenshot 2025-12-17 013858" src="https://github.com/user-attachments/assets/1a70c5d0-8ecc-45b5-aadd-4080f9a0ca78" />
+
 ## 🛠️ Tech Stack
 
 - **Backend**: PHP 7.4+ (Socket-based scanning)
