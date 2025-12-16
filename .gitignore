@@ -1,0 +1,41 @@
+# Network Port Analyzer - Git Ignore
+
+# Configuration
+config/config.php
+.env
+
+# Logs
+logs/*.log
+logs/*.txt
+!logs/.gitkeep
+
+# Exports
+exports/*
+!exports/.gitkeep
+
+# Uploads
+uploads/*
+!uploads/.gitkeep
+
+# Vendor
+vendor/
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary
+*.tmp
+*.bak
+*.swp
+*~
+
+# Session
+session/*
+!session/.gitkeep
